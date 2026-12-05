@@ -1,0 +1,35 @@
+{
+    "project": "AI Research Paper Analyzer",
+    "source_file": "research_paper.pdf.pdf",
+    "total_pages": 1,
+    "total_cleaned_pages": 1,
+    "total_chunks": 4,
+    "chunk_size": 1000,
+    "chunk_overlap": 200,
+    "chunks": [
+        {
+            "chunk_id": 1,
+            "page_number": 1,
+            "local_chunk_number": 1,
+            "content": "TECHNICAL SKILLS • Languages: Python, C++, Java, JavaScript, Bash • AI/ML: Machine Learning, Computer Vision, OpenCV, MediaPipe • Data: NumPy, Pandas, Data Analysis • Web/Backend: Django, Streamlit, React • Tools: Git, GitHub, Jupyter Notebook, VS Code, Linux • Databases: MySQL, SQLite CERTIFICATIONS • IBM Machine Learning with Python • Introduction to Generative AI – Google • IBM Artificial Intelligence ACHIEVEMENTS • Participated in college-level hackathons and coding contests. • Presented Sign Language Recognition project at college Project Exhibition. • Completed structured coding practice through LeetCode/DSA problem solving. SHIVAM SIKKA +91-8595631575 | shivamsikka458@gmail.com | LinkedIn | GitHub | LeetCode | Delhi, India EDUCATION B.Tech – Computer Science and Engineering CGPA: 7.5 VIT Bhopal University 2024 – 2028 AISSCE (Non-Medical) Khemo Devi Public School 2023 – 2024 AISSE Vivekanand School 2021 – 2022 PROJECTS Sign Language Recognition System github.com/project-exhibitio"
+        },
+        {
+            "chunk_id": 2,
+            "page_number": 1,
+            "local_chunk_number": 2,
+            "content": "5 VIT Bhopal University 2024 – 2028 AISSCE (Non-Medical) Khemo Devi Public School 2023 – 2024 AISSE Vivekanand School 2021 – 2022 PROJECTS Sign Language Recognition System github.com/project-exhibition-repo Python, OpenCV, NumPy, Machine Learning • Developed a real-time sign-language recognition system using computer vision and a machine-learning classifier. • Built a gesture-data collection pipeline and stored structured datasets for model training. • Processed hand-landmark features to classify sign-language characters. • Developed and demonstrated a live interface for real-time predictions. Credit Card Fraud Detection System github.com/Credit-card-Fraud... Python, Pandas, Scikit-Learn, Machine Learning • Developed a machine learning classification model to identify and block fraudulent credit card transactions. • Conducted extensive exploratory data analysis (EDA) and addressed severe class imbalance using data sampling techniques. • Evaluated and optimized model performance using p"
+        },
+        {
+            "chunk_id": 3,
+            "page_number": 1,
+            "local_chunk_number": 3,
+            "content": "credit card transactions. • Conducted extensive exploratory data analysis (EDA) and addressed severe class imbalance using data sampling techniques. • Evaluated and optimized model performance using precision, recall, and F1-score metrics to ensure reliable detection rates and minimize false positives. DWSIM Parametric Runs Automation Tool github.com/fosee-screening-task Python, DWSIM Automation API, Chemical Process Simulation, Data Analysis • Developed an automated parameter-sweeping tool using Python and the DWSIM API to run sensitivity analyses on chemical process flowsheets. • Automated dynamic input updates, error handling, and data extraction into structured Excel/CSV reports for performance evaluation. • Reduced manual simulation iteration time by executing automated batch runs across complex thermodynamic streams."
+        },
+        {
+            "chunk_id": 4,
+            "page_number": 1,
+            "local_chunk_number": 4,
+            "content": "oss complex thermodynamic streams."
+        }
+    ]
+}
